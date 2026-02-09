@@ -1,0 +1,54 @@
+{
+    "fruta": [
+        {
+            "nome": "ma\u00c3\u00a7\u00c3\u00a3",
+            "quantidade": 10,
+            "preco": 1,
+            "taxa_revenda": 0.2
+        },
+        {
+            "nome": "p\u00c3\u00aara",
+            "quantidade": 10,
+            "preco": 2,
+            "taxa_revenda": 0.2
+        },
+        {
+            "nome": "morango",
+            "quantidade": 18,
+            "preco": 3,
+            "taxa_revenda": 0.2
+        },
+        {
+            "nome": "melancia",
+            "quantidade": 3,
+            "preco": 4,
+            "taxa_revenda": 0.2
+        }
+    ],
+    "sapatilhas": [
+        {
+            "nome": "Nike",
+            "quantidade": 9,
+            "preco": 99,
+            "taxa_revenda": 0.2
+        },
+        {
+            "nome": "Adidas",
+            "quantidade": 10,
+            "preco": 120,
+            "taxa_revenda": 0.2
+        },
+        {
+            "nome": "Puma",
+            "quantidade": 10,
+            "preco": 70,
+            "taxa_revenda": 0.2
+        },
+        {
+            "nome": "New Balance",
+            "quantidade": 7,
+            "preco": 100,
+            "taxa_revenda": 0.2
+        }
+    ]
+}
